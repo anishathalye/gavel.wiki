@@ -1,0 +1,1 @@
+Welcome to the Gavel wiki! This is the place for user-contributed documentation on Gavel.
