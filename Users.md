@@ -2,6 +2,7 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 
 <!-- format: event name + link + purpose -->
 
-* [HackMIT 2016](https://hackmit.org/) - 200-team expo judging
+* [HackMIT 2016](https://hackmit.org/)
 * [HackPrinceton Fall 2016](https://hackprinceton.com/)
 * [WildHacks 2016](http://wildhacks.org/)
+* [Junction 2016](https://hackjunction.com/)
