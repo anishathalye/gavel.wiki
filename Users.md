@@ -6,3 +6,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [HackPrinceton Fall 2016](https://hackprinceton.com/)
 * [WildHacks 2016](http://wildhacks.org/)
 * [Junction 2016](https://hackjunction.com/)
+* [Uncommon Hacks 2017](https://uncommonhacks.com/)
