@@ -7,3 +7,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [WildHacks 2016](http://wildhacks.org/)
 * [Junction 2016](https://hackjunction.com/)
 * [Uncommon Hacks 2017](https://uncommonhacks.com/)
+* [BoilerMake Spring 2017)(https://boilermake.org/)
