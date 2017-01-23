@@ -1,6 +1,6 @@
 Users of Gavel (not including the prerelease version). If you use Gavel, please add your event to the list!
 
-<!-- format: event name + link + purpose -->
+<!-- format: event name + link -->
 
 * [HackMIT 2016](https://hackmit.org/)
 * [HackPrinceton Fall 2016](https://hackprinceton.com/)
