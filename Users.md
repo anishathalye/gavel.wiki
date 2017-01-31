@@ -9,3 +9,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [Uncommon Hacks 2017](https://uncommonhacks.com/)
 * [BoilerMake Spring 2017](https://boilermake.org/)
 * [Hack Cambridge Recurse](https://hackcambridge.com)
+* [McHacks](https://mchacks.io)
