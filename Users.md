@@ -10,4 +10,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [BoilerMake Spring 2017](https://boilermake.org/)
 * [Hack Cambridge Recurse](https://hackcambridge.com)
 * [McHacks](https://mchacks.io)
-* [Yale Undergraduate Research Conference](https://yura.undergradresearch.org/conference)
+* [2017 Yale Undergraduate Research Conference](https://yura.undergradresearch.org/conference)
