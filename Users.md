@@ -13,3 +13,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [2017 Yale Undergraduate Research Conference](http://yura.undergradresearch.org/conference)
 * [MakeMIT 2017](https://makemit.org/)
 * [Blueprint 2017](https://blueprint.hackmit.org/)
+* [Hack In the North 2017](https://www.hackinthenorth.com/)
