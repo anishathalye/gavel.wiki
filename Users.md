@@ -16,4 +16,8 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [Blueprint 2017](https://blueprint.hackmit.org/)
 * [Hack In the North 2017](https://www.hackinthenorth.com/)
 * [HackBeanpot 2017](https://hackbeanpot.com/)
+* [nwHacks 2017](https://www.nwhacks.io/)
 * [HAkron 2017](https://hakron2017.devpost.com/)
+* [Freetail Hackers 2017](https://freetailhackers.com/)
+* [HackRU Spring 2017](http://www.hackru.org/)
+* [BostonHacks 2017](https://bostonhacks.io/)
