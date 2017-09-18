@@ -22,3 +22,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [HackRU Spring 2017](http://www.hackru.org/)
 * [BostonHacks 2017](https://bostonhacks.io/)
 * [Ultimate Software 48hours](http://www.ultimatesoftware.com/)
+* [HackMIT 2017](https://hackmit.org/)
