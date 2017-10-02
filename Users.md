@@ -24,3 +24,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [Ultimate Software 48hours](http://www.ultimatesoftware.com/)
 * [HackMIT 2017](https://hackmit.org/)
 * [HAkron 2017](https://hakron.io/)
+* [HackUTA 2017] (https://hackuta.com/)
