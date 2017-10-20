@@ -25,3 +25,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [HackMIT 2017](https://hackmit.org/)
 * [HAkron 2017](https://hakron.io/)
 * [HackUTA 2017](https://hackuta.com/)
+* [MV Hacks 2017](https://mv-hacks.com/)
