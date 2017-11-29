@@ -27,3 +27,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [HackUTA 2017](https://hackuta.com/)
 * [MV Hacks 2017](https://mv-hacks.com/)
 * [Junction 2017](https://hackjunction.com/)
+* [YHack 2017](https://yhack.org/)
