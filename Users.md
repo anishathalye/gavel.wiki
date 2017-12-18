@@ -28,3 +28,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [MV Hacks 2017](https://mv-hacks.com/)
 * [Junction 2017](https://hackjunction.com/)
 * [YHack 2017](https://yhack.org/)
+* [Snowday '17](http://snowday.projectcipher.io/)
