@@ -31,3 +31,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [Snowday '17](http://snowday.projectcipher.io/)
 * [UofTHacks V](https://uofthacks.com)
 * [ConUHacks III 2018](https://conuhacks.io/)
+* [nwHacks 2018](https://www.nwhacks.io/)
