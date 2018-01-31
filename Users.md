@@ -32,3 +32,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [UofTHacks V](https://uofthacks.com)
 * [ConUHacks III 2018](https://conuhacks.io/)
 * [nwHacks 2018](https://www.nwhacks.io/)
+* [uOttaHack 2018](https://uottahack.com/)
