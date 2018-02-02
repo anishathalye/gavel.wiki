@@ -33,4 +33,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [ConUHacks III 2018](https://conuhacks.io/)
 * [nwHacks 2018](https://www.nwhacks.io/)
 * [uOttaHack 2018](https://uottahack.com/)
-* [HackRice Spring 2018](https://uottahack.com/)
+* [HackRice Spring 2018](https://hack.rice.edu/)
