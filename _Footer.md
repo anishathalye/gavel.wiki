@@ -1,1 +1,0 @@
-[hackScholars V1](hackscholars.org)
