@@ -36,3 +36,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [HackRice Spring 2018](https://hack.rice.edu/)
 * [SpartaHack IV](https://spartahack.com/)
 * [hackScholars V1](http://hackscholars.org/)
+* [CornHacks 2018](https://cornhacks.com/)
