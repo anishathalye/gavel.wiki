@@ -39,4 +39,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [CornHacks 2018](https://cornhacks.com/)
 * [MasseyHacks IV](https://masseyhacks.ca/)
 * [DeHUB Kenya Hack](http://csokimathi.club/)
-* [HackTM](http://hacktm.ro/)
+* [HackTM 2018](http://hacktm.ro/)
