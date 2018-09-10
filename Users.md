@@ -41,3 +41,4 @@ Users of Gavel (not including the prerelease version). If you use Gavel, please 
 * [DeHUB Kenya Hack](http://csokimathi.club/)
 * [HackTM 2018](http://hacktm.ro/)
 * [ToledoHacks II: Electric Boogaloo](http://toledohacks.com)
+* [HackRice Fall 2018](https://hack.rice.edu/)
