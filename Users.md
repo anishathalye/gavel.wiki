@@ -1,4 +1,4 @@
-Users of Gavel (not including the prerelease version). If you use Gavel, please add your event to the list!
+If you use Gavel, please add your event to the list!
 
 <!-- format: event name + link -->
 
