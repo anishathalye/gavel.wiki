@@ -43,3 +43,4 @@ If you use Gavel, please add your event to the list!
 * [ToledoHacks II: Electric Boogaloo](http://toledohacks.com)
 * [HackRice Fall 2018](https://hack.rice.edu/)
 * [HackMIT 2018](https://hackmit.org/)
+* [HackHarvard 2018](http://hackharvard.io/)
