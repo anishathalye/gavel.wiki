@@ -46,3 +46,4 @@ If you use Gavel, please add your event to the list!
 * [HackHarvard 2018](http://hackharvard.io/)
 * [VandyHacks V](https://vandyhacks.org/)
 * [TAMUhack 2018](https://tamuhack.com/)
+* [UofTHacks VI](https://uofthacks.com/)
