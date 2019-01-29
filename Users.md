@@ -32,7 +32,7 @@ If you use Gavel, please add your event to the list!
 * [UofTHacks V](https://uofthacks.com)
 * [ConUHacks III 2018](https://conuhacks.io/)
 * [nwHacks 2018](https://www.nwhacks.io/)
-* [uOttaHack 2018](https://uottahack.com/)
+* [uOttaHack 2018](https://uottahack.ca/)
 * [HackRice Spring 2018](https://hack.rice.edu/)
 * [SpartaHack IV](https://spartahack.com/)
 * [hackScholars V1](http://hackscholars.org/)
@@ -48,3 +48,4 @@ If you use Gavel, please add your event to the list!
 * [TAMUhack 2018](https://tamuhack.com/)
 * [UofTHacks VI](https://uofthacks.com/)
 * [CUhackit 2019](https://CUhack.it/)
+* [uOttaHack 2019](https://uottahack.ca/)
