@@ -49,3 +49,4 @@ If you use Gavel, please add your event to the list!
 * [UofTHacks VI](https://uofthacks.com/)
 * [CUhackit 2019](https://CUhack.it/)
 * [uOttaHack 2019](https://uottahack.ca/)
+* [HackBeanpot 2019](https://hackbeanpot.com/)
