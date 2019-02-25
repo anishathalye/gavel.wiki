@@ -30,6 +30,7 @@ If you use Gavel, please add your event to the list!
 * [YHack 2017](https://yhack.org/)
 * [Snowday '17](http://snowday.projectcipher.io/)
 * [UofTHacks V](https://uofthacks.com)
+* [Blueprint 2018](https://blueprint.hackmit.org/)
 * [ConUHacks III 2018](https://conuhacks.io/)
 * [nwHacks 2018](https://www.nwhacks.io/)
 * [uOttaHack 2018](https://uottahack.ca/)
@@ -50,3 +51,4 @@ If you use Gavel, please add your event to the list!
 * [CUhackit 2019](https://CUhack.it/)
 * [uOttaHack 2019](https://uottahack.ca/)
 * [HackBeanpot 2019](https://hackbeanpot.com/)
+* [Blueprint 2019](https://blueprint.hackmit.org/)
