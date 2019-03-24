@@ -52,3 +52,4 @@ If you use Gavel, please add your event to the list!
 * [uOttaHack 2019](https://uottahack.ca/)
 * [HackBeanpot 2019](https://hackbeanpot.com/)
 * [Blueprint 2019](https://blueprint.hackmit.org/)
+* [HackWCU 2019](https://hackwcu.org)
