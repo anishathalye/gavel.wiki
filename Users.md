@@ -55,3 +55,4 @@ If you use Gavel, please add your event to the list!
 * [Blueprint 2019](https://blueprint.hackmit.org/)
 * [HackWCU 2019](https://hackwcu.org)
 * [HackRice Spring 2019](https://hack.rice.edu/)
+* [Salalah Hackathon 2019](http://en.smartoman.om/SalalahHackathon.aspx?cms=iQRpheuphYtJ6pyXUGiNqnTQ4pxyOsrc)
