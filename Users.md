@@ -59,3 +59,4 @@ If you use Gavel, please add your event to the list!
 * [HackMIT 2019](https://hackmit.org/)
 * [UniHack 2019](https://unihack.eu/)
 * [SD Hacks 2019](https://sdhacks.io/)
+* [H.A.R.D. Hack 2019](http://hardhacksd.com/)
