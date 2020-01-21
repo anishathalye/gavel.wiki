@@ -60,3 +60,4 @@ If you use Gavel, please add your event to the list!
 * [UniHack 2019](https://unihack.eu/)
 * [SD Hacks 2019](https://sdhacks.io/)
 * [H.A.R.D. Hack 2020](http://hardhacksd.com/)
+* [Hack Cambridge 101](https://hackcambridge.com/)
