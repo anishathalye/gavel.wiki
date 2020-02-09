@@ -62,3 +62,4 @@ If you use Gavel, please add your event to the list!
 * [H.A.R.D. Hack 2020](http://hardhacksd.com/)
 * [Hack Cambridge 101](https://hackcambridge.com/)
 * [Blockchains4Hacks 2020](https://blockchainsforschools.org/hackathon)
+* [HackKU2020](https://hackku-2020.devpost.com/)
