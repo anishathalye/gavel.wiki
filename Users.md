@@ -64,3 +64,4 @@ If you use Gavel, please add your event to the list!
 * [Blockchains4Hacks 2020](https://blockchainsforschools.org/hackathon)
 * [HackKU2020](https://hackku-2020.devpost.com/)
 * [Hack Kosice 2020](https://hackkosice.com/)
+* [TreeHacks 2020](https://treehacks.com/)
