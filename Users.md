@@ -67,3 +67,4 @@ If you use Gavel, please add your event to the list!
 * [TreeHacks 2020](https://treehacks.com/)
 * [HackBeanpot 2020](https://hackbeanpot.com/)
 * [nwHacks 2020](https://www.nwhacks.io/)
+* [HackKU 2020](https://www.hackku.org/)
