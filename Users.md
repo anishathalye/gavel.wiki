@@ -59,6 +59,7 @@ If you use Gavel, please add your event to the list!
 * [HackMIT 2019](https://hackmit.org/)
 * [UniHack 2019](https://unihack.eu/)
 * [SD Hacks 2019](https://sdhacks.io/)
+* [TAMU Datathon 2019](https://2019.tamudatathon.com/)
 * [H.A.R.D. Hack 2020](http://hardhacksd.com/)
 * [Hack Cambridge 101](https://hackcambridge.com/)
 * [Blockchains4Hacks 2020](https://blockchainsforschools.org/hackathon)
