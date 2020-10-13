@@ -71,4 +71,3 @@ If you use Gavel, please add your event to the list!
 * [nwHacks 2020](https://www.nwhacks.io/)
 * [HackKU 2020](https://www.hackku.org/)
 * [HackThis 2020](https://hackthis.hackillinois.org/)
-* [HackDavis 2020](https://hackdavis.io/)
