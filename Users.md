@@ -72,3 +72,4 @@ If you use Gavel, please add your event to the list!
 * [HackKU 2020](https://www.hackku.org/)
 * [HackThis 2020](https://hackthis.hackillinois.org/)
 * [HackPrague 2020](https://www.hackprague.com/hackathon2020)
+* [hackTAMS Fall 2020](https://hacktams.org/)
