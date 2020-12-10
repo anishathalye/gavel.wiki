@@ -57,7 +57,7 @@ If you use Gavel, please add your event to the list!
 * [HackRice Spring 2019](https://hack.rice.edu/)
 * [Salalah Hackathon 2019](http://en.smartoman.om/SalalahHackathon.aspx?cms=iQRpheuphYtJ6pyXUGiNqnTQ4pxyOsrc)
 * [HackMIT 2019](https://hackmit.org/)
-* [UniHack 2019](https://unihack.eu/)
+* [UniHack 2019](https://2019.unihack.eu/)
 * [SD Hacks 2019](https://sdhacks.io/)
 * [TAMUhack 2019](https://tamuhack.com/th/2019/)
 * [TAMU Datathon 2019](https://2019.tamudatathon.com/)
@@ -73,3 +73,4 @@ If you use Gavel, please add your event to the list!
 * [HackThis 2020](https://hackthis.hackillinois.org/)
 * [HackPrague 2020](https://www.hackprague.com/hackathon2020)
 * [hackTAMS Fall 2020](https://hacktams.org/)
+* [UniHack 2020](https://unihack.eu/)
