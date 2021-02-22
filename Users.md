@@ -74,3 +74,4 @@ If you use Gavel, please add your event to the list!
 * [HackPrague 2020](https://www.hackprague.com/hackathon2020)
 * [hackTAMS Fall 2020](https://hacktams.org/)
 * [UniHack 2020](https://unihack.eu/)
+* [UofTHacks VIII](https://uofthacks.com/)
