@@ -75,3 +75,4 @@ If you use Gavel, please add your event to the list!
 * [hackTAMS Fall 2020](https://hacktams.org/)
 * [UniHack 2020](https://unihack.eu/)
 * [UofTHacks VIII](https://uofthacks.com/)
+* [Highfield Hack 2021](https://highfieldhack.co.uk/)
