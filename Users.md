@@ -76,3 +76,4 @@ If you use Gavel, please add your event to the list!
 * [UniHack 2020](https://unihack.eu/)
 * [UofTHacks VIII](https://uofthacks.com/)
 * [Highfield Hack 2021](https://highfieldhack.co.uk/)
+* [RowdyHacks 2021](https://rowdyhacks.io/)
