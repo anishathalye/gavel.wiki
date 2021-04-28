@@ -77,3 +77,4 @@ If you use Gavel, please add your event to the list!
 * [UofTHacks VIII](https://uofthacks.com/)
 * [Highfield Hack 2021](https://highfieldhack.co.uk/)
 * [RowdyHacks 2021](https://rowdyhacks.io/)
+* [HackKU 2021](https://hackku.org)
