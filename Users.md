@@ -64,6 +64,7 @@ If you use Gavel, please add your event to the list!
 * [H.A.R.D. Hack 2020](http://hardhacksd.com/)
 * [Hack Cambridge 101](https://hackcambridge.com/)
 * [Blockchains4Hacks 2020](https://blockchainsforschools.org/hackathon)
+* [Hack Western 2020](https://www.hackwestern.com/)
 * [HackKU2020](https://hackku-2020.devpost.com/)
 * [Hack Kosice 2020](https://hackkosice.com/)
 * [TreeHacks 2020](https://treehacks.com/)
@@ -80,3 +81,4 @@ If you use Gavel, please add your event to the list!
 * [HackKU 2021](https://hackku.org)
 * [Hack the 6ix 2021](https://2021.hackthe6ix.com)
 * [Summer of Math Exposition (soME1)](https://www.3blue1brown.com/blog/some1)
+* [Hack Western 2021](https://www.hackwestern.com/)
