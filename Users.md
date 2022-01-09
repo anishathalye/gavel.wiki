@@ -61,6 +61,7 @@ If you use Gavel, please add your event to the list!
 * [SD Hacks 2019](https://sdhacks.io/)
 * [TAMUhack 2019](https://tamuhack.com/th/2019/)
 * [TAMU Datathon 2019](https://2019.tamudatathon.com/)
+* [UofTHacks VII](https://uofthacks.com/)
 * [H.A.R.D. Hack 2020](http://hardhacksd.com/)
 * [Hack Cambridge 101](https://hackcambridge.com/)
 * [Blockchains4Hacks 2020](https://blockchainsforschools.org/hackathon)
@@ -82,3 +83,4 @@ If you use Gavel, please add your event to the list!
 * [Hack the 6ix 2021](https://2021.hackthe6ix.com)
 * [Summer of Math Exposition (soME1)](https://www.3blue1brown.com/blog/some1)
 * [Hack Western 2021](https://www.hackwestern.com/)
+* [UofTHacks IX](https://uofthacks.com/)
