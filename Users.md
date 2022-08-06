@@ -81,6 +81,6 @@ If you use Gavel, please add your event to the list!
 * [RowdyHacks 2021](https://rowdyhacks.io/)
 * [HackKU 2021](https://hackku.org)
 * [Hack the 6ix 2021](https://2021.hackthe6ix.com)
-* [Summer of Math Exposition (soME1)](https://www.3blue1brown.com/blog/some1)
+* [Summer of Math Exposition (SoME)](https://www.3blue1brown.com/blog/some1)
 * [Hack Western 2021](https://www.hackwestern.com/)
 * [UofTHacks IX](https://uofthacks.com/)
