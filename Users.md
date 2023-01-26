@@ -83,6 +83,8 @@ If you use Gavel, please add your event to the list!
 * [Hack the 6ix 2021](https://2021.hackthe6ix.com)
 * [Summer of Math Exposition (SoME)](https://www.3blue1brown.com/blog/some1)
 * [Hack Western 2021](https://www.hackwestern.com/)
+* [TartanHacks 2021](https://tartanhacks.com/)
+* [TartanHacks 2022](https://tartanhacks.com/)
 * [UofTHacks IX](https://uofthacks.com/)
 * [HackTX 2022](https://hacktx.com/)
 * [Render Capital Competition 2022](https://render.capital/competition/)
