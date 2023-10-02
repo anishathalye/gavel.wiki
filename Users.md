@@ -88,3 +88,4 @@ If you use Gavel, please add your event to the list!
 * [UofTHacks IX](https://uofthacks.com/)
 * [HackTX 2022](https://hacktx.com/)
 * [Render Capital Competition 2022](https://render.capital/competition/)
+* [HackUMass XI](https://hackumass.com)
