@@ -89,3 +89,4 @@ If you use Gavel, please add your event to the list!
 * [HackTX 2022](https://hacktx.com/)
 * [Render Capital Competition 2022](https://render.capital/competition/)
 * [HackUMass XI](https://hackumass.com)
+* [UniHack 2023](https://unihack.eu)
