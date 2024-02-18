@@ -91,3 +91,4 @@ If you use Gavel, please add your event to the list!
 * [HackUMass XI](https://hackumass.com)
 * [UniHack 2023](https://unihack.eu)
 * [Hack(H)er413 2024](https://www.hackher413.com)
+* [Cal Hacks](https://calhacks.io)
