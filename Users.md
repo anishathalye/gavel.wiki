@@ -92,3 +92,4 @@ If you use Gavel, please add your event to the list!
 * [UniHack 2023](https://unihack.eu)
 * [Hack(H)er413 2024](https://www.hackher413.com)
 * [Cal Hacks](https://calhacks.io)
+* [Bayesian Optimization Hackathon for Chemistry and Materials 2024](https://ac-bo-hackathon.github.io/)
