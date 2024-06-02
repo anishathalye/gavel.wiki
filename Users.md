@@ -94,3 +94,4 @@ If you use Gavel, please add your event to the list!
 * [Cal Hacks](https://calhacks.io)
 * [Bayesian Optimization Hackathon for Chemistry and Materials 2024](https://ac-bo-hackathon.github.io/)
 * [Solve the SDGs 2024](https://www.solvethesdgs.com/)
+* [Junctionx Tirana 2024](https://tirana.hackjunction.com/)
