@@ -97,3 +97,4 @@ If you use Gavel, please add your event to the list!
 * [Hack with AI](https://hack-with-ai.devpost.com/)
 * [Junctionx Tirana 2024](https://tirana.hackjunction.com/)
 * [Stupid Hack 2024](https://eu.junctionplatform.com/events/stupid-hack-2024)
+* [UniHack 2024](https://unihack.eu)
