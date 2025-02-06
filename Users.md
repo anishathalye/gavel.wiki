@@ -99,3 +99,4 @@ If you use Gavel, please add your event to the list!
 * [Stupid Hack 2024](https://eu.junctionplatform.com/events/stupid-hack-2024)
 * [UniHack 2024](https://unihack.eu)
 * [The Raccoons 2024](https://theraccoons.org/en/events/hackathons/hackathon2024)
+* [HackDuke 2025](https://2025.hackduke.org/)
