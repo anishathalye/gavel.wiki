@@ -106,3 +106,4 @@ If you use Gavel, please add your event to the list!
 * [HackDuke 2025](https://2025.hackduke.org/)
 * [DAHacks 3.5](https://deanzahacks.com)
 * [HackPSU Fall 2025](https://hackpsu.org)
+* [WeaveHacks 2 Fall 2025](https://lu.ma/weavehacks2)
