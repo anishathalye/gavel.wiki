@@ -109,3 +109,4 @@ If you use Gavel, please add your event to the list!
 * [WeaveHacks 2 Fall 2025](https://lu.ma/weavehacks2)
 * [NUS Hackers' Hack&Roll](https://hacknroll.nushackers.org/)
 * [Garuda Hacks 6.0](https://2025.garudahacks.com/)
+* [CompuFest 2026 at YachayTech](https://compufest.yachaytech.edu.ec)
